@@ -1,0 +1,13 @@
+android/out/
+*.keystore
+*.p12
+*.apk.idsig
+*.apk
+*.jks
+*.secret
+*.log
+*.sqlite*
+*.db
+.env*
+local.properties
+node_modules/

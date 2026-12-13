@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="co.valinor.cuentas" android:versionCode="6" android:versionName="1.5">
+<uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+<application android:label="Valinor" android:icon="@mipmap/launcher" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<activity android:name=".Main" android:exported="true" android:windowSoftInputMode="adjustResize">
+<meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity>
+<activity android:name=".Diagnostics" android:label="@string/diagnostics" android:process=":diagnostics" android:exported="true" android:taskAffinity="co.valinor.cuentas.diagnostics"/>
+</application></manifest>

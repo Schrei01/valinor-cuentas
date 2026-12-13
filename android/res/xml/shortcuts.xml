@@ -1,0 +1,5 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="diagnostics" android:shortcutShortLabel="@string/diagnostics">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="co.valinor.cuentas" android:targetClass="co.valinor.cuentas.Diagnostics"/>
+    </shortcut>
+</shortcuts>
